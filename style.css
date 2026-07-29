@@ -1,0 +1,100 @@
+﻿body {
+    h1 {
+        color: blue;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    background-color: dimgray;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+
+    img {
+        display: block;
+        margin: 20px auto;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 5px solid white;
+    }
+
+
+    .baslik {
+        background-color: white;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    #isim {
+        color: blue;
+    }
+
+    button {
+        background-color: royalblue;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+    a {
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+        a:hover {
+            color: yellow;
+        }
+
+    h1, p, h3, h4 {
+        text-align: center;
+    }
+
+    ul {
+        width: 200px;
+        margin: auto;
+    }
+
+    table {
+        margin: auto;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 1px solid black;
+        padding: 10px;
+    }
+
+    .iletisim {
+        text-align: center;
+    }
+
+    form {
+        text-align: center;
+    }
+}
+ol {
+    width: fit-content;
+    margin: auto;
+    text-align: left;
+}
+a {
+    display: inline-block;
+    margin: 10px;
+}
+.sosyal {
+    text-align: center;
+}
+body {
+    color: white;
+}
